@@ -6,8 +6,8 @@ Welcome to the widemelon-linux-client wiki!
 
 ### [Input configs](./input-configs.md)
 
-### [Themes](./Themes.md)
+### [Themes](./themes.md)
 
-### [Pages](./Pages.md)
+### [Pages](./pages.md)
 
-### [Analog stick calibration](./Stick-calibration.md)
+### [Analog stick calibration](./stick-calibration.md)
