@@ -7,3 +7,5 @@ Welcome to the widemelon-linux-client wiki!
 ### [Input configs](./input-configs.md)
 
 ### [Themes](./Themes.md)
+
+### [Pages](./Pages.md)
