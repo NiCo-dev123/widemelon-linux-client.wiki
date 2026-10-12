@@ -9,3 +9,5 @@ Welcome to the widemelon-linux-client wiki!
 ### [Themes](./Themes.md)
 
 ### [Pages](./Pages.md)
+
+### [Analog stick calibration](./Stick-calibration.md)
