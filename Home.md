@@ -5,3 +5,5 @@ Welcome to the widemelon-linux-client wiki!
 ### [Key mapping](./key-mapping.md)
 
 ### [Input configs](./input-configs.md)
+
+### [Themes](./Themes.md)
