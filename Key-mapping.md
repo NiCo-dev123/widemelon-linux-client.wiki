@@ -48,6 +48,10 @@ The stylus can move in a circular area centered on the screen.
 
 The stick will move the stylus freely around the screen area.
 
+## Cursor wrapped
+
+The stick will move the stylus freely around the screen area. When the stick is at the far right of the screen, it will wrap around and appear at the far left. The opposite is true. This works better for games that use the screen for camera controls.
+
 # Input types
 
 ## Physical buttons
@@ -81,8 +85,13 @@ Toggle a stylus press. It will automatically hold the stylus at the location of 
 
 ## Screen press
 
-Move the stylus to fixed X,Y coordinates on the screen and press the stylus.
-This is very useful for games that use fixed UI elements on the bottom screen.
+Hold the stylus at fixed DS touchscreen coordinates while the mapped physical input is held. This is useful for games with fixed UI elements on the bottom screen.
+
+- `X coordinate`: 0–255
+- `Y coordinate`: 0–191
+- `Release delay`: 1–10 frames, 2 by default
+
+If the stylus is inactive, it teleports to the selected coordinates and presses immediately. If it is already active, the client releases it, waits for the configured delay, then teleports and presses. Releasing the physical input releases the stylus.
 
 # Input configuration files
 
